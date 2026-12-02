@@ -183,8 +183,7 @@ global-obesity-gdp-analysis/
 ├── Fig3_region_summary.png
 ├── CISC7204-Assgn02-Pair06-RevisedProjectProposal.pdf
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ---
@@ -195,8 +194,6 @@ global-obesity-gdp-analysis/
 - [Data-cleaning notebook](./filter_2024_clean.ipynb)
 - [Cleaned 2024 dataset](./2024_cleaned.csv)
 - [Raw dataset](./obese%20vs%20GDP%20per%20capita.csv)
-- [Interactive obesity map](./Fig2a_map_obesity.html)
-- [Interactive GDP map](./Fig2b_map_gdp.html)
 - [Revised project proposal](./CISC7204-Assgn02-Pair06-RevisedProjectProposal.pdf)
 
 ---
