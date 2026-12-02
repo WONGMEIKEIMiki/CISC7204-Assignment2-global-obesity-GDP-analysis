@@ -94,7 +94,7 @@ The choropleth map displays adult obesity prevalence across countries. Higher va
 
 **Main insight:** Obesity prevalence has a strong geographic pattern that cannot be explained by GDP per capita alone.
 
-> An interactive Plotly version is included in [`Fig2a_map_obesity.html`](./Fig2a_map_obesity.html). Download the HTML file and open it in a web browser to explore country-level values.
+> An interactive Plotly version is included in (https://wongmeikeimiki.github.io/CISC7204-Assignment2-global-obesity-GDP-analysis/Fig2a_map_obesity.html). 
 
 ### Figure 2b. Global Distribution of GDP per Capita
 
@@ -104,7 +104,7 @@ The choropleth map shows the global distribution of GDP per capita. Higher value
 
 **Main insight:** The geographic distribution of GDP only partially overlaps with the distribution of obesity prevalence, reinforcing the importance of regional and country-specific factors.
 
-> An interactive Plotly version is included in [`Fig2b_map_gdp.html`](./Fig2b_map_gdp.html). Download the HTML file and open it in a web browser to explore country-level values.
+> An interactive Plotly version is included in (https://wongmeikeimiki.github.io/CISC7204-Assignment2-global-obesity-GDP-analysis/Fig2b_map_gdp.html). 
 
 ### Figure 3. Regional Averages of Obesity Prevalence and GDP per Capita
 
