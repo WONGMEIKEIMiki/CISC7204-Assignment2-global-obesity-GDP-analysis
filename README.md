@@ -198,12 +198,73 @@ global-obesity-gdp-analysis/
 
 ---
 
+## Reproducing the Analysis
+
+### Requirements
+
+- Python 3.10 or later
+- Jupyter Notebook
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Included Data
+
+The raw dataset used in this project is included as:
+
+`obese vs GDP per capita.csv`
+
+The cleaned dataset is included as:
+
+`2024_cleaned.csv`
+
+### Running the Data-Cleaning Workflow
+
+1. Download or clone this repository.
+2. Keep the CSV files and notebooks in the repository root directory.
+3. Open `filter_2024_clean.ipynb`.
+4. Run all cells from top to bottom.
+5. Confirm that `2024_cleaned.csv` is generated successfully.
+
+### Running the Analysis
+
+1. Open `Obesity-vs-GDP per capita.ipynb`.
+2. Run all cells from top to bottom.
+3. Confirm that the scatter plot, regional summary, static maps, and interactive HTML maps are generated.
+
+Expected outputs include:
+
+- `Fig1_scatter.png`
+- `Fig2a_map_obesity.png`
+- `Fig2a_map_obesity.html`
+- `Fig2b_map_gdp.png`
+- `Fig2b_map_gdp.html`
+- `Fig3_region_summary.png`
+
+The interactive HTML maps can be opened locally in a web browser or through the GitHub Pages links provided in this README.
+
+---
+
+
 ## Data Sources
 
 The project uses public data from Our World in Data:
 
 1. [Share of adults who are obese vs. GDP per capita](https://ourworldindata.org/grapher/obesity-vs-gdp?time=2016..latest)
 2. [GDP per capita, World Bank](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
+
+---
+
+### Data Usage and Permissions
+
+This project uses publicly accessible data published through Our World in Data for educational analysis and visualization.
+
+The original data providers retain ownership of their source data. Users who reuse or redistribute the data should review the attribution, licensing, and reuse conditions stated on the original Our World in Data dataset pages.
+
+This repository includes a processed copy of the data used to reproduce the submitted course analysis. The data are not presented as original work by the project authors.
 
 ---
 
