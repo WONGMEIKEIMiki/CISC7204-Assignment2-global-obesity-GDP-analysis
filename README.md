@@ -30,7 +30,6 @@ This project investigates whether countries with higher GDP per capita also tend
 
 The project demonstrates a complete data science workflow, including raw-data inspection, preprocessing, missing-value handling, country-level validation, exploratory data analysis, statistical interpretation, and visual storytelling with static and interactive visualizations.
 
-> **Project type:** Two-person group assignment for CISC7204 Data Science and Data Visualization
 
 ### Research Question
 
@@ -136,7 +135,7 @@ The main steps were:
 
 ```text
 2024 records before missing-value removal: 227
-Final analysis-ready observations:          186 countries
+Final analysis-ready observations: 186 countries
 ```
 
 | File | Role in the workflow |
@@ -243,8 +242,6 @@ Expected outputs include:
 - `Fig2b_map_gdp.png`
 - `Fig2b_map_gdp.html`
 - `Fig3_region_summary.png`
-
-The interactive HTML maps can be opened locally in a web browser or through the GitHub Pages links provided in this README.
 
 ---
 
